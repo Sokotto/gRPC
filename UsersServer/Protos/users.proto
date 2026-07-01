@@ -1,0 +1,28 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "UsersService";
+
+package users;
+
+service UserService {
+  rpc CreateUser (CreateUserRequest) returns (UserResponse);
+  rpc DeleteUser (DeleteUserRequest) returns (DeleteUserResponse);
+}
+
+message CreateUserRequest {
+  string email = 1;
+}
+
+message DeleteUserRequest {
+  int32 user_id = 1;
+  bool is_super_admin = 2;
+}
+
+message UserResponse {
+  int32 id = 1;
+  string email = 2;
+}
+
+message DeleteUserResponse {
+  string message = 1;
+}

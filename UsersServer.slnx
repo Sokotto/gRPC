@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UsersClient/UsersClient.csproj" />
+  <Project Path="UsersServer/UsersServer.csproj" />
+</Solution>
